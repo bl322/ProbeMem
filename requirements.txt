@@ -1,0 +1,5 @@
+numpy>=1.24
+# optional: RingMem (HNSW index)
+faiss-cpu>=1.7
+# optional: LexicalState (MinHash baseline)
+datasketch==2.0.0
